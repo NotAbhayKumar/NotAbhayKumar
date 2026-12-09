@@ -1,10 +1,3 @@
-<!-- 
-  SETUP: 
-  1. Create a repo named exactly like your GitHub username (e.g. github.com/yourname/yourname)
-  2. Upload README.md and the /assets folder to it
-  3. Replace every YOUR_USERNAME below with your GitHub username
--->
-
 <div align="center">
   <img src="./assets/header.svg" alt="Animated header: Hello, World! ABHAY KUMAR" width="100%" />
 </div>
@@ -25,9 +18,8 @@
 
 <br/>
 
-- 🎓 Engineering student who loves turning ideas into working software
-- 🔭 Exploring **mobile apps, cloud, computer vision & blockchain**
-- 🧪 Learning by building: small projects, big experiments
+> \_ Engineering undergrad exploring software development and problem-solving.
+
 - 🤝 Always open to collaborate on open-source and hackathon projects
 
 <br/>
@@ -83,10 +75,10 @@
 ## `% github_stats`
 
 <div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=6" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=6" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=NotAbhayKumar&show_icons=true&theme=tokyonight&hide_border=true&border_radius=6" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotAbhayKumar&layout=compact&theme=tokyonight&hide_border=true&border_radius=6" />
   <br/>
-  <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=6" />
+  <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com?user=NotAbhayKumar&theme=tokyonight&hide_border=true&border_radius=6" />
 </div>
 
 <br/>
@@ -94,9 +86,9 @@
 ## `@ connect`
 
 <div align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0b3a4f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1c2a66?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-2b1457?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:mr.abhaykumar@outlook.com"><img src="https://img.shields.io/badge/Email-0b3a4f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/notabhaykumar"><img src="https://img.shields.io/badge/LinkedIn-1c2a66?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/notabhaykumar_"><img src="https://img.shields.io/badge/Instagram-2b1457?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </div>
 
 <br/>
