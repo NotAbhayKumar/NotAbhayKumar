@@ -72,17 +72,6 @@
 
 <br/>
 
-## `% github_stats`
-
-<div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=NotAbhayKumar&show_icons=true&theme=tokyonight&hide_border=true&border_radius=6" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotAbhayKumar&layout=compact&theme=tokyonight&hide_border=true&border_radius=6" />
-  <br/>
-  <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com?user=NotAbhayKumar&theme=tokyonight&hide_border=true&border_radius=6" />
-</div>
-
-<br/>
-
 ## `@ connect`
 
 <div align="center">
