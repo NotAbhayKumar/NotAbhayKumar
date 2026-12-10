@@ -25,9 +25,6 @@
 
 <br/>
 
-- 🎓 Engineering student who loves turning ideas into working software
-- 🔭 Exploring **mobile apps, cloud, computer vision & blockchain**
-- 🧪 Learning by building: small projects, big experiments
 - 🤝 Always open to collaborate on open-source and hackathon projects
 
 <br/>
@@ -94,17 +91,6 @@
 
 <div align="center">
   <img src="./assets/stats.svg" alt="RPG style player stats and quest log" width="90%" />
-</div>
-
-<br/>
-
-## `% github_stats`
-
-<div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=6" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=6" />
-  <br/>
-  <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=6" />
 </div>
 
 <br/>
